@@ -1,3 +1,3 @@
 # SCMRPGwebbrowse
 
-Web build of an RPG Maker game using EasyRPG Player.
+EasyRPG Player web build and game files will be hosted here.
